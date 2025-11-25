@@ -1,0 +1,118 @@
+{
+  "associations" : [ {
+    "emailId" : "19a9f9edf42a7311",
+    "threadId" : null,
+    "jobId" : "25-0001-W Jamie Smith",
+    "createdAt" : "2025-11-21T12:01:24.9340055"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHV8wAA",
+    "threadId" : null,
+    "jobId" : "25-0001-C Jamie Smith",
+    "createdAt" : "2025-11-21T12:19:46.0895464"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHV9QAA",
+    "threadId" : null,
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-21T12:20:50.9653197"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEJMlbRwAA",
+    "threadId" : null,
+    "jobId" : "25-0001-C Jamie Smith",
+    "createdAt" : "2025-11-21T12:21:18.3032221"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHUAwAA",
+    "threadId" : null,
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-21T12:22:27.0918131"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHP_AAA",
+    "threadId" : null,
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-21T12:23:17.9010792"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHZ7wAA",
+    "threadId" : null,
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-21T12:23:33.7091165"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHZ9wAA",
+    "threadId" : null,
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-21T12:24:47.0658196"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHaAAAA",
+    "threadId" : null,
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-21T12:26:57.1175951"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAEKmHaBgAA",
+    "threadId" : null,
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-21T12:27:07.4394842"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAHXWuwJQQFhBs7nCvTr_mR8=",
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-24T12:25:17.6673258"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAMN935KQuopInle4ySx71MY=",
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-24T13:38:47.9196238"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAELpE_iwAA",
+    "threadId" : null,
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-25T12:46:18.6623095"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAFal4s__rglNlHNphIAFg1Y=",
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-25T12:54:03.4726383"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQALAOU_1MrxpKmpXKqvhviiE=",
+    "jobId" : "25-0001-C Jamie Smith",
+    "createdAt" : "2025-11-25T12:54:07.0394962"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAN8mU0qUDpdAt3jZczhy4_8=",
+    "jobId" : "25-0001-W Jamie Smith",
+    "createdAt" : "2025-11-25T12:54:09.9499545"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQABqPdaPfKiROhEBXtK_qdo0=",
+    "jobId" : "25-0001-C Jamie Smith",
+    "createdAt" : "2025-11-25T12:54:20.5750815"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAOWPf-FsYyNIi0H6EhTjnqw=",
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-25T12:54:23.0360741"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAFfTcClArw5FoGyxAXRAqEA=",
+    "jobId" : "25-0001-W Jamie Smith",
+    "createdAt" : "2025-11-25T12:54:26.349345"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQABlnl3pRAQtDrGoHxkZMATQ=",
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-25T13:21:12.0546492"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQAE_RKyIsR2tJjgMwclVLb8c=",
+    "jobId" : "25-0002-W John Arnold",
+    "createdAt" : "2025-11-25T13:22:48.3482322"
+  }, {
+    "emailId" : null,
+    "threadId" : "AAQkADEzYTk5ZDIyLWIxNDYtNDQ0MC05NDlmLWFmODM2ZmQyZDkxOQAQALcLT9k_eVVJtplN_rhoYCk=",
+    "jobId" : "25-0001-W Jamie Smith",
+    "createdAt" : "2025-11-25T13:22:59.4980133"
+  }, {
+    "emailId" : "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AES6GAFCtW0CmKMcFspXLNgAELpGq2QAA",
+    "threadId" : null,
+    "jobId" : "25-0003-W Amy Adams",
+    "createdAt" : "2025-11-25T13:24:05.6667507"
+  } ]
+}
